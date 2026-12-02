@@ -52,7 +52,6 @@ I believe in learning by building — not just consuming tutorials.
 
 ### 🤖 AI & Automation
 <p align="left">
-  <img src="https://img.shields.io/badge/Lovable-AI%20Prototyping-FF6F00?style=for-the-badge&logo=rocket&logoColor=white" />
   <img src="https://img.shields.io/badge/Agentic%20AI-Autonomous%20Systems-8A2BE2?style=for-the-badge&logo=brain&logoColor=white" />
   <img src="https://img.shields.io/badge/AI--Driven%20UI-Intelligent%20Interfaces-00C4CC?style=for-the-badge&logo=figma&logoColor=white" />
 </p>
