@@ -1,3 +1,6 @@
+<div align="center">
+<a href="https://freeimage.host/i/qeo5gN1"><img src="https://iili.io/qeo5gN1.md.png" alt="qeo5gN1.md.png" border="0"></a>
+</div>
 <h1 align="center">Hi, I'm Sankey 👋</h1>
 <p align="center">Learning Java, building apps with Flutter and Firebase, and solving real-world problems with code.</p>
  
@@ -56,8 +59,8 @@
 ## 📬 Connect
  
 - GitHub: [@Sanketgawali4377](https://github.com/Sanketgawali4377)
-- LinkedIn: [your-profile](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
-- Email: your-email@example.com
+- LinkedIn: https://rb.gy/ouodvo
+- Email: sanketgawali4377@gmail.com
  
 ---
  
