@@ -1,120 +1,64 @@
-<div align="center">
-
-<a href="https://freeimage.host/i/qeo5gN1"><img src="https://iili.io/qeo5gN1.md.png" alt="qeo5gN1.md.png" border="0"></a>
-
-<h1>Hi 👋, I'm Sanket Gawali</h1>
-
-<h3>🚀 Building • Learning • Innovating</h3>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=First-Year+Computer+Engineering+Student;AI+Enthusiast;Vibe+Coder;Full+Stack+Learner;Chess+Player+♟️" />
-
-</div>
-
----
-
-## 🧠 About Me
-
-I’m a **First-Year Computer Engineering student (SPPU)** who enjoys turning ideas into real, working systems.  
-
-I’m currently exploring **AI-powered development, fast prototyping, and full-stack building**, focusing on projects that combine **logic, creativity, and real-world impact**.  
-
-I believe in learning by building — not just consuming tutorials.  
-
-♟️ I approach coding like chess:  
-**analyze → plan → execute → improve**
-
----
-
-## 🔥 Current Focus
-
-- 🤖 AI-driven development & automation  
-- ⚡ Fast prototyping using tools like Lovable  
-- 🧠 Strengthening DSA & problem-solving  
-- 🌐 Learning full-stack development step-by-step  
-- 🏫 Building autonomous college projects (SPPU)  
-
----
-
-## 🛠️ Tech Arsenal
-
-### 💻 Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-</p>
-
-### 🎨 Frontend & Design
-<p align="left">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
-### 🤖 AI & Automation
-<p align="left">
-  <img src="https://img.shields.io/badge/Agentic%20AI-Autonomous%20Systems-8A2BE2?style=for-the-badge&logo=brain&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI--Driven%20UI-Intelligent%20Interfaces-00C4CC?style=for-the-badge&logo=figma&logoColor=white" />
-</p>
-
-### ⚙️ Tools & Cloud
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
-
----
-
-## 📊 GitHub Metrics
- <summary><h2>📊 Stats and Activity</h2></summary>
-
-  <h3>🔥 Streak Stats</h3>
-
-  <!-- GitHub Readme Streak Stats - https://github.com/sanketgawali4377/github-readme-streak-stats -->
-  <p>
-    <a href="https://github.com/sanketgawali4377/github-readme-streak-stats">
-      <!-- Use https://streak-stats.demolab.com or self-host with your own Vercel app - visit https://git.io/streak-stats for instructions -->
-      <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="sanketgawali4377's streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=sanketgawali4377&theme=monokai-metallian&hide_border=true&short_numbers=true"/>
-    </a>
-    <p>🔥 Get streak stats for your profile at <a href="https://git.io/streak-stats">git.io/streak-stats</a></p>
-  </p>
+<h1 align="center">Hi, I'm Sankey 👋</h1>
+<p align="center">Learning Java, building apps with Flutter and Firebase, and solving real-world problems with code.</p>
+ 
 <p align="center">
-  <img src="./snake-output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <img src="https://img.shields.io/badge/Java-learning-orange?logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-Dart-02569B?logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-backend-FFCA28?logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-next-6DB33F?logo=springboot&logoColor=white" />
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,100:ec4899&height=2"/>
-</p>
-  
-  <!-- https://github.com/ashutosh00710/github-readme-activity-graph -->
-
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="sanketgawali4377's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=sanketgawali4377&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
-
-
-## 🛠️ Featured Projects
-
-- **AI Fast-Prototype:** High-speed web app built using Vibe Coding + Lovable  
-- **Autonomous Lab Projects:** Real implementations from SPPU curriculum  
-- **Tech Presentation:** AI-driven innovation concepts  
-
+ 
 ---
-
-
-## 🤝 Connect with Me
-
-<p align="left">
-
-<a href="mailto:sanketgawali4377@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/sanket-gawali-047083384">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://sanketgawali.me">
-  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
-<br><br>
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+ 
+## 🙋 About Me
+ 
+- 💻 I'm learning **Java** step by step, starting with core Java, OOP and DSA.
+- 📱 I build apps with **Flutter, Firebase and Google Maps Platform**.
+- 🌱 Next on my list: **Spring Boot**.
+- 🎯 I enjoy turning ideas into working projects and writing clean, readable code.
+ 
+## 🚀 Projects
+ 
+| Project | Description | Tech |
+|---------|-------------|------|
+| [**Java_Programing_Hub**](https://github.com/Sanketgawali4377/Java_Programing_Hub) | Topic-wise Java programs: core Java, OOP and DSA practice | Java |
+| [**DBMS-Hub**](https://github.com/Sanketgawali4377/DBMS-Hub) | My DBMS and SQL learning journey: queries, concepts and practice problems | SQL |
+| **SafeRoute** | Passenger safety and law enforcement response platform for local transport in India | Flutter, Firebase, Google Maps Platform |
+ 
+> Add the SafeRoute repo link once it is public, or delete that row.
+ 
+## 🛠️ Tech Stack
+ 
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?logo=googlemaps&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?logo=googlebigquery&logoColor=white)
+![MySQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
+ 
+## 📈 Currently Working On
+ 
+- ✅ Core Java and DSA practice
+- 🔄 Object-oriented programming (constructors, polymorphism, abstraction)
+- 🔄 SafeRoute
+- ⏳ Collections, exceptions, then Spring Boot
+ 
+## 📊 GitHub Stats
+ 
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sanketgawali4377&show_icons=true&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanketgawali4377&layout=compact&hide_border=true" />
 </p>
+ 
+## 📬 Connect
+ 
+- GitHub: [@Sanketgawali4377](https://github.com/Sanketgawali4377)
+- LinkedIn: [your-profile](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+- Email: your-email@example.com
+ 
+---
+ 
+<p align="center">⭐ Thanks for visiting. Feel free to explore my repositories.</p>
